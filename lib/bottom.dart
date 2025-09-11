@@ -24,11 +24,18 @@ class _bottomNavState extends State<bottomNav> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: navbar[currentindex],
+      
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: Colors.white,
         currentIndex: currentindex,
+        selectedLabelStyle: TextStyle(
+          fontFamily: 'Poppins',
+          fontWeight: FontWeight.bold,
+          fontSize: 12
+        ),
         onTap: tap,
         type: BottomNavigationBarType.fixed,
+        
         items: [
           BottomNavigationBarItem(
             icon: Icon(Icons.home, color: Colors.deepPurple),
