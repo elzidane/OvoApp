@@ -33,6 +33,7 @@ class _bottomNavState extends State<bottomNav> {
           fontWeight: FontWeight.bold,
           fontSize: 12
         ),
+        showUnselectedLabels: false,
         onTap: tap,
         type: BottomNavigationBarType.fixed,
         
@@ -44,7 +45,7 @@ class _bottomNavState extends State<bottomNav> {
           ),
           
           BottomNavigationBarItem(
-            icon: Icon(Icons.qr_code, color: Colors.deepPurple),
+            icon: Icon(Icons.qr_code_scanner, color: Colors.deepPurple),
             label: "QRIS",
           ),
           BottomNavigationBarItem(
